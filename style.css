@@ -1,0 +1,22 @@
+
+
+body {
+    background-color: #C8DBB6;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.flower {
+    width: 300px;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.flower:hover {
+    transform: scale(1.3);
+}
